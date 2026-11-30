@@ -1,0 +1,24 @@
+# Terra Livre
+
+> Site brasileiro em português (pt-BR) com guias permanentes e notícias selecionadas sobre esporte e movimento. Publicado por Terra Livre (terralivre.com). Cobre modalidades, prática, equipamentos, calendários, cultura esportiva e o Brasileirão (classificação, jogos, times e artilharia).
+
+## Páginas principais
+- [Início](https://terralivre.com/)
+- [Esportes / Brasileirão](https://terralivre.com/esportes)
+- [Modalidades](https://terralivre.com/secoes/modalidades)
+- [Prática](https://terralivre.com/secoes/pratica)
+- [Equipamentos](https://terralivre.com/secoes/equipamentos)
+- [Calendários](https://terralivre.com/secoes/calendarios)
+- [Cultura](https://terralivre.com/secoes/cultura)
+
+## Dados esportivos
+- [Hub do Brasileirão](https://terralivre.com/esportes) — classificação, próximos jogos, resultados, times e artilharia
+- [Sobre e padrões editoriais](https://terralivre.com/sobre)
+- [Privacidade](https://terralivre.com/privacidade)
+
+## Marca
+- Marca: Terra Livre
+- Nicho: esporte e movimento
+- Sobre / padrões: https://terralivre.com/sobre
+- Privacidade (LGPD): https://terralivre.com/privacidade
+- Contato: contato@terralivre.com

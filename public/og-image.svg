@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#28301C"/>
+  <rect x="0" y="0" width="1200" height="630" fill="#323D25" opacity="0.9"/>
+  <circle cx="980" cy="120" r="220" fill="#9A7E3B" opacity="0.28"/>
+  <circle cx="180" cy="520" r="180" fill="#D2CF9A" opacity="0.18"/>
+  <text x="80" y="280" fill="#D2CF9A" font-family="Syne, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="0.2em">ESPORTE E MOVIMENTO</text>
+  <text x="80" y="390" fill="#FFFFFF" font-family="Syne, Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="-0.04em">Terra Livre</text>
+  <text x="80" y="470" fill="#D2CF9A" font-family="Newsreader, Georgia, serif" font-size="32">Notícias e guias com clareza</text>
+</svg>

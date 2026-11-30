@@ -1,0 +1,1 @@
+export function Stamp(){return <div className="stamp" aria-label="Vinte guias para adultos"><svg viewBox="0 0 120 120"><defs><path id="orbit" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs><text><textPath href="#orbit">20 GUIAS • NO SEU RITMO • 20 GUIAS • </textPath></text><circle cx="60" cy="60" r="5"/></svg></div>}
